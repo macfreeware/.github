@@ -14,6 +14,11 @@ The apps are developed on GitLab at [gitlab.com/freeware2](https://gitlab.com/fr
 
 <table>
 <tr>
+<td align="center" width="72"><a href="https://github.com/macfreeware/macpdf"><img src="https://macfreeware.github.io/assets/img/macpdf-icon.png" width="56" alt="MacPdf"></a></td>
+<td><a href="https://github.com/macfreeware/macpdf"><b>MacPdf</b></a> · PDF reader and markup tool<br><sub>A free alternative to <b>PDF Expert</b>, <b>Skim</b> and <b>Adobe Acrobat Reader</b> for reading and marking up PDFs on the Mac.</sub></td>
+<td align="center"><a href="https://gitlab.com/freeware2/macpdf/-/releases/permalink/latest/downloads/MacPdf.zip"><img src="https://raw.githubusercontent.com/macfreeware/.github/main/profile/buttons/macpdf.png" height="52" alt="Download MacPdf"></a></td>
+</tr>
+<tr>
 <td align="center" width="72"><a href="https://github.com/macfreeware/macnotepp"><img src="https://macfreeware.github.io/assets/img/macnotepp-icon.png" width="56" alt="MacNote++"></a></td>
 <td><a href="https://github.com/macfreeware/macnotepp"><b>MacNote++</b></a> · Text, code and hex editor<br><sub>A free alternative to <b>BBEdit</b>, <b>CotEditor</b> and <b>Sublime Text</b> for everyday text and code editing on the Mac.</sub></td>
 <td align="center"><a href="https://gitlab.com/freeware2/macnotepp/-/releases/permalink/latest/downloads/MacNotePP.zip"><img src="https://raw.githubusercontent.com/macfreeware/.github/main/profile/buttons/macnotepp.png" height="52" alt="Download MacNote++"></a></td>
@@ -83,6 +88,11 @@ Uygulamalar GitLab'da, [gitlab.com/freeware2](https://gitlab.com/freeware2) adre
 ## Uygulamalar
 
 <table>
+<tr>
+<td align="center" width="72"><a href="https://github.com/macfreeware/macpdf"><img src="https://macfreeware.github.io/assets/img/macpdf-icon.png" width="56" alt="MacPdf"></a></td>
+<td><a href="https://github.com/macfreeware/macpdf"><b>MacPdf</b></a> · PDF okuyucu ve işaretleme aracı<br><sub>Mac'te PDF okumak ve işaretlemek için <b>PDF Expert</b>, <b>Skim</b> ve <b>Adobe Acrobat Reader</b>'a ücretsiz bir alternatif.</sub></td>
+<td align="center"><a href="https://gitlab.com/freeware2/macpdf/-/releases/permalink/latest/downloads/MacPdf.zip"><img src="https://raw.githubusercontent.com/macfreeware/.github/main/profile/buttons/macpdf-tr.png" height="52" alt="İndir: MacPdf"></a></td>
+</tr>
 <tr>
 <td align="center" width="72"><a href="https://github.com/macfreeware/macnotepp"><img src="https://macfreeware.github.io/assets/img/macnotepp-icon.png" width="56" alt="MacNote++"></a></td>
 <td><a href="https://github.com/macfreeware/macnotepp"><b>MacNote++</b></a> · Metin, kod ve hex düzenleyici<br><sub>Mac'te günlük metin ve kod düzenleme için <b>BBEdit</b>, <b>CotEditor</b> ve <b>Sublime Text</b>'e ücretsiz bir alternatif.</sub></td>
